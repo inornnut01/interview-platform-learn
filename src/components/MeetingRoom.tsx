@@ -22,6 +22,7 @@ import {
 } from "./ui/dropdown-menu";
 import { DropdownMenu } from "./ui/dropdown-menu";
 import EndCallButton from "./EndCallButton";
+import CodeEditor from "./CodeEditor";
 
 function MeetingRoom() {
   const router = useRouter();
@@ -105,7 +106,7 @@ function MeetingRoom() {
         <ResizableHandle withHandle />
 
         <ResizablePanel defaultSize={65} minSize={25}>
-          CodeEditor
+          <CodeEditor />
         </ResizablePanel>
       </ResizablePanelGroup>
     </div>
